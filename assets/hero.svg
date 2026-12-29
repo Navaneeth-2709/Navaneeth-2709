@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Navaneeth Nandan — B.Tech Artificial Intelligence and Data Science Student">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080D18"/>
+      <stop offset="0.55" stop-color="#0A1628"/>
+      <stop offset="1" stop-color="#06121F"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00E5A8"/>
+      <stop offset="0.5" stop-color="#00D4C5"/>
+      <stop offset="1" stop-color="#00BFFF"/>
+      <animate attributeName="x1" values="0;0.25;0" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1;0.75;1" dur="7s" repeatCount="indefinite"/>
+    </linearGradient>
+    <radialGradient id="glowG" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#00E5A8" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#00E5A8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#00BFFF" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#00BFFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .title { font: 700 54px 'Segoe UI', Arial, sans-serif; fill: #EAF2FF; }
+      .sub { font: 600 25px 'Segoe UI', Arial, sans-serif; fill: url(#accent); }
+      .tags { font: 500 19px 'Segoe UI', Arial, sans-serif; fill: #B9CDE8; }
+      .fade1 { opacity: 0; animation: rise 1.1s ease-out 0.15s forwards; }
+      .fade2 { opacity: 0; animation: rise 1.1s ease-out 0.55s forwards; }
+      .fade3 { opacity: 0; animation: rise 1.1s ease-out 0.95s forwards; }
+      @keyframes rise { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: translateY(0); } }
+      .float { animation: drift 6s ease-in-out infinite alternate; }
+      .float2 { animation: drift 8s ease-in-out infinite alternate-reverse; }
+      @keyframes drift { from { transform: translateY(0); } to { transform: translateY(-16px); } }
+      .pulse { animation: pulse 3.6s ease-in-out infinite alternate; }
+      @keyframes pulse { from { opacity: 0.35; } to { opacity: 0.95; } }
+    </style>
+  </defs>
+  <rect width="1200" height="340" rx="24" fill="url(#bg)"/>
+  <ellipse cx="180" cy="60" rx="340" ry="170" fill="url(#glowG)"/>
+  <ellipse cx="1030" cy="300" rx="360" ry="180" fill="url(#glowB)"/>
+  <g fill="none" stroke="url(#accent)" stroke-width="1.6" opacity="0.55">
+    <polygon class="float" points="1050,52 1092,76 1092,124 1050,148 1008,124 1008,76"/>
+    <polygon class="float2" points="112,238 142,255 142,289 112,306 82,289 82,255"/>
+    <circle class="float2" cx="958" cy="252" r="26"/>
+    <circle class="float" cx="208" cy="84" r="15"/>
+  </g>
+  <g fill="#00E5A8">
+    <circle class="pulse" cx="150" cy="150" r="4"/>
+    <circle class="pulse" cx="1015" cy="190" r="4" fill="#00BFFF"/>
+    <circle class="pulse" cx="905" cy="70" r="3"/>
+    <circle class="pulse" cx="300" cy="282" r="3" fill="#00BFFF"/>
+    <circle class="pulse" cx="720" cy="48" r="3"/>
+    <circle class="pulse" cx="480" cy="300" r="3"/>
+  </g>
+  <text class="title fade1" x="600" y="128" text-anchor="middle" filter="url(#soft)">Hi, I'm Navaneeth Nandan 👋</text>
+  <text class="sub fade2" x="600" y="182" text-anchor="middle">B.Tech Artificial Intelligence and Data Science Student</text>
+  <text class="tags fade3" x="600" y="232" text-anchor="middle">Data Analytics &#160;•&#160; AI Development &#160;•&#160; Python Programming &#160;•&#160; AWS Cloud Computing &#160;•&#160; Web Development</text>
+  <rect x="300" y="268" width="600" height="5" rx="2.5" fill="url(#accent)" filter="url(#soft)"/>
+  <rect x="0" y="334" width="1200" height="6" fill="url(#accent)"/>
+</svg>
