@@ -1,12 +1,29 @@
-# 👋 Hi, I'm Navaneeth Nandan
+<div align="center">
 
-## 👨‍💻 About Me
+<img src="assets/hero.svg" alt="Navaneeth Nandan — B.Tech Artificial Intelligence and Data Science Student" width="100%"/>
 
-I am a **B.Tech Artificial Intelligence and Data Science** student, and an aspiring **Data Analyst**, **AI Developer**, **Python Developer**, **Cloud Practitioner**, and **Web Developer**.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect_with_me-080D18?style=for-the-badge&logo=linkedin&logoColor=00BFFF&labelColor=080D18&color=00BFFF)](https://www.linkedin.com/in/navaneeth2709/)
+[![GitHub](https://img.shields.io/badge/GitHub-Navaneeth--2709-080D18?style=for-the-badge&logo=github&logoColor=00E5A8&labelColor=080D18&color=00E5A8)](https://github.com/Navaneeth-2709)
+![Profile Views](https://komarev.com/ghpvc/?username=Navaneeth-2709&label=Profile%20Views&color=00BFFF&style=for-the-badge)
 
-I am learning and developing my skills across **Data Analytics**, **Artificial Intelligence**, **Python programming**, **AWS Cloud Computing**, and **Web Development**. I enjoy hands-on learning, building real-world projects, solving problems, and documenting my learning journey on GitHub — step by step, in public.
+</div>
 
-> **Learning, Building, and Growing — One Project at a Time. 🚀**
+<img src="assets/divider.svg" alt="" width="100%"/>
+
+## 🧑‍💻 About Me
+
+I am an aspiring **Data Analyst** and **AI Developer**, also exploring **Python Programming**, **AWS Cloud Computing**, and **Web Development** as a B.Tech Artificial Intelligence and Data Science student.
+
+I enjoy:
+
+- 🌱 Learning new technologies
+- 🛠️ Building practical, real-world projects
+- 🧩 Solving programming problems
+- 🤖 Exploring AI and data
+- ☁️ Developing cloud-based applications
+- 📣 Sharing my learning journey publicly
+
+> **Turning curiosity into code, data into insights, and ideas into projects. 🚀**
 
 ```yaml
 name: Navaneeth Nandan
@@ -24,131 +41,113 @@ currently_learning:
   - Power BI
   - AI and Machine Learning
   - AWS Cloud Computing
-focus:
-  - Hands-on learning and real-world projects
-  - Solving problems with data and code
-  - Documenting every lab step by step
-  - Learning in public
 progress:
   w3schools_lessons_completed: 20
   w3schools_exercises_solved: 49
 ```
 
----
+<img src="assets/divider.svg" alt="" width="100%"/>
 
-## 🛠️ Tech Stack
+## ⚡ Tech Stack
 
-> These are my learning areas and skills in development — I am building them through hands-on practice, not claiming expert level.
+> These are my learning areas and skills in development — built through hands-on practice, step by step.
 
-### 💻 Programming Languages
+### 💻 Programming
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-080D18?style=for-the-badge&logo=python&logoColor=00E5A8&labelColor=080D18&color=00E5A8)
+![Java](https://img.shields.io/badge/Java-080D18?style=for-the-badge&logo=openjdk&logoColor=00BFFF&labelColor=080D18&color=00BFFF)
+![JavaScript](https://img.shields.io/badge/JavaScript-080D18?style=for-the-badge&logo=javascript&logoColor=00E5A8&labelColor=080D18&color=00E5A8)
+![SQL](https://img.shields.io/badge/SQL-080D18?style=for-the-badge&logo=mysql&logoColor=00BFFF&labelColor=080D18&color=00BFFF)
 
 ### 📊 Data Analytics
 
-![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Data Cleaning](https://img.shields.io/badge/Data_Cleaning-FF9900?style=for-the-badge&logo=databricks&logoColor=white)
-![Data Visualisation](https://img.shields.io/badge/Data_Visualisation-0D1117?style=for-the-badge&logo=chartdotjs&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-080D18?style=for-the-badge&logo=microsoftexcel&logoColor=00E5A8&labelColor=080D18&color=00E5A8)
+![Power BI](https://img.shields.io/badge/Power_BI-080D18?style=for-the-badge&logo=powerbi&logoColor=00BFFF&labelColor=080D18&color=00BFFF)
+![Pandas](https://img.shields.io/badge/Pandas-080D18?style=for-the-badge&logo=pandas&logoColor=00E5A8&labelColor=080D18&color=00E5A8)
+![NumPy](https://img.shields.io/badge/NumPy-080D18?style=for-the-badge&logo=numpy&logoColor=00BFFF&labelColor=080D18&color=00BFFF)
+![Data Cleaning](https://img.shields.io/badge/Data_Cleaning-080D18?style=for-the-badge&logo=databricks&logoColor=00E5A8&labelColor=080D18&color=00E5A8)
+![Data Visualization](https://img.shields.io/badge/Data_Visualization-080D18?style=for-the-badge&logo=chartdotjs&logoColor=00BFFF&labelColor=080D18&color=00BFFF)
 
-### 🤖 Artificial Intelligence & Machine Learning
+### 🤖 AI & Machine Learning
 
-![Artificial Intelligence](https://img.shields.io/badge/Artificial_Intelligence-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Data Science](https://img.shields.io/badge/Data_Science-0D1117?style=for-the-badge&logo=kaggle&logoColor=white)
+![Artificial Intelligence](https://img.shields.io/badge/Artificial_Intelligence-080D18?style=for-the-badge&logo=openai&logoColor=00E5A8&labelColor=080D18&color=00E5A8)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-080D18?style=for-the-badge&logo=tensorflow&logoColor=00BFFF&labelColor=080D18&color=00BFFF)
+![Data Science](https://img.shields.io/badge/Data_Science-080D18?style=for-the-badge&logo=kaggle&logoColor=00E5A8&labelColor=080D18&color=00E5A8)
 
 ### 🌐 Web Development
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-080D18?style=for-the-badge&logo=html5&logoColor=00E5A8&labelColor=080D18&color=00E5A8)
+![CSS3](https://img.shields.io/badge/CSS3-080D18?style=for-the-badge&logo=css3&logoColor=00BFFF&labelColor=080D18&color=00BFFF)
+![JavaScript](https://img.shields.io/badge/JavaScript-080D18?style=for-the-badge&logo=javascript&logoColor=00E5A8&labelColor=080D18&color=00E5A8)
 
-### ☁️ Cloud Computing
+### ☁️ Cloud
 
-![AWS](https://img.shields.io/badge/Amazon_Web_Services-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Amazon EC2](https://img.shields.io/badge/Amazon_EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white)
-![AWS Cloud Practitioner](https://img.shields.io/badge/AWS_Cloud_Practitioner_Concepts-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![AWS](https://img.shields.io/badge/Amazon_Web_Services-080D18?style=for-the-badge&logo=amazonaws&logoColor=00E5A8&labelColor=080D18&color=00E5A8)
+![Amazon EC2](https://img.shields.io/badge/Amazon_EC2-080D18?style=for-the-badge&logo=amazonec2&logoColor=00BFFF&labelColor=080D18&color=00BFFF)
 
-### 🧰 Tools & Platforms
+### 🧰 Tools
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Jupyter Notebook](https://img.shields.io/badge/Jupyter_Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Git](https://img.shields.io/badge/Git-080D18?style=for-the-badge&logo=git&logoColor=00E5A8&labelColor=080D18&color=00E5A8)
+![GitHub](https://img.shields.io/badge/GitHub-080D18?style=for-the-badge&logo=github&logoColor=00BFFF&labelColor=080D18&color=00BFFF)
+![VS Code](https://img.shields.io/badge/VS_Code-080D18?style=for-the-badge&logo=visualstudiocode&logoColor=00E5A8&labelColor=080D18&color=00E5A8)
+![Jupyter Notebook](https://img.shields.io/badge/Jupyter_Notebook-080D18?style=for-the-badge&logo=jupyter&logoColor=00BFFF&labelColor=080D18&color=00BFFF)
 
----
+<img src="assets/divider.svg" alt="" width="100%"/>
 
 ## 🌱 Currently Learning
 
-![Data Analytics](https://img.shields.io/badge/Data_Analytics-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Python Programming](https://img.shields.io/badge/Python_Programming-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![AI and Machine Learning](https://img.shields.io/badge/AI_and_Machine_Learning-412991?style=for-the-badge&logo=openai&logoColor=white)
-![AWS Cloud Computing](https://img.shields.io/badge/AWS_Cloud_Computing-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Hands-on Projects](https://img.shields.io/badge/Hands--on_Projects-0D1117?style=for-the-badge&logo=github&logoColor=white)
+<div align="center">
 
----
+![Data Analytics](https://img.shields.io/badge/Data_Analytics-080D18?style=for-the-badge&logo=microsoftexcel&logoColor=00E5A8&labelColor=080D18&color=00E5A8)
+![Python Programming](https://img.shields.io/badge/Python_Programming-080D18?style=for-the-badge&logo=python&logoColor=00BFFF&labelColor=080D18&color=00BFFF)
+![SQL](https://img.shields.io/badge/SQL-080D18?style=for-the-badge&logo=mysql&logoColor=00E5A8&labelColor=080D18&color=00E5A8)
+![Power BI](https://img.shields.io/badge/Power_BI-080D18?style=for-the-badge&logo=powerbi&logoColor=00BFFF&labelColor=080D18&color=00BFFF)
+![AI and Machine Learning](https://img.shields.io/badge/AI_and_Machine_Learning-080D18?style=for-the-badge&logo=openai&logoColor=00E5A8&labelColor=080D18&color=00E5A8)
+![AWS Cloud Computing](https://img.shields.io/badge/AWS_Cloud_Computing-080D18?style=for-the-badge&logo=amazonaws&logoColor=00BFFF&labelColor=080D18&color=00BFFF)
+![Hands-on Projects](https://img.shields.io/badge/Hands--on_Projects-080D18?style=for-the-badge&logo=github&logoColor=00E5A8&labelColor=080D18&color=00E5A8)
 
-## ☁️ Featured Projects & Labs
+</div>
 
-### ☁️ AWS Cloud Projects
+<img src="assets/divider.svg" alt="" width="100%"/>
 
-| Project | Summary |
-| --- | --- |
-| **[Launch Your First EC2 Instance](https://github.com/Navaneeth-2709/aws-ec2-first-instance-lab)** | Amazon Linux 2023 on `t3.micro` (Mumbai), key pair, security group, EC2 Instance Connect, safe clean-up, and 12 EC2 interview questions |
+## 🚀 Featured Projects
 
-### 📊 Data Analytics Projects
-
-| Project | Summary |
-| --- | --- |
-| 🚧 Coming soon | Data analytics projects will be added here as I build them |
-
-### 🐍 Python Projects
-
-| Project | Summary |
-| --- | --- |
-| 🚧 Coming soon | Python projects will be added here as I build them |
-
-### 🤖 AI / Machine Learning Projects
-
-| Project | Summary |
-| --- | --- |
-| 🚧 Coming soon | AI / ML projects will be added here as I build them |
-
-### 🌐 Web Development Projects
-
-| Project | Summary |
-| --- | --- |
-| 🚧 Coming soon | Web development projects will be added here as I build them |
+| Category | Project | Summary |
+| --- | --- | --- |
+| ☁️ **AWS Cloud Projects** | **[Launch Your First EC2 Instance](https://github.com/Navaneeth-2709/aws-ec2-first-instance-lab)** | Amazon Linux 2023 on `t3.micro` (Mumbai), key pair, security group, EC2 Instance Connect, safe clean-up, and 12 EC2 interview questions |
+| 📊 **Data Analytics Projects** | 🚧 Coming soon | Projects will be added here as I build them |
+| 🐍 **Python Projects** | 🚧 Coming soon | Projects will be added here as I build them |
+| 🤖 **AI / Machine Learning Projects** | 🚧 Coming soon | Projects will be added here as I build them |
+| 🌐 **Web Development Projects** | 🚧 Coming soon | Projects will be added here as I build them |
 
 > 🔒 In every lab, I keep credentials private, restrict access, and stop or terminate resources after practice to avoid unnecessary cost.
 
----
+<img src="assets/divider.svg" alt="" width="100%"/>
 
-## 📊 GitHub Analytics
+## 📈 GitHub Analytics
 
-![Navaneeth's GitHub stats](https://github-readme-stats-fast.vercel.app/api?username=Navaneeth-2709&show_icons=true&bg_color=0D1117&title_color=FF9900&icon_color=FF9900&text_color=F0F6FC&border_color=FF9900)
-![Navaneeth's GitHub streak](https://streak-stats.demolab.com?user=Navaneeth-2709&background=0D1117&ring=FF9900&fire=FF9900&currStreakLabel=F0F6FC&dates=8B949E&currStreakNum=F0F6FC&sideNums=F0F6FC&border=FF9900)
+<div align="center">
 
-![Most Used Languages](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Navaneeth-2709&layout=compact&bg_color=0D1117&title_color=FF9900&text_color=F0F6FC&border_color=FF9900)
+![Navaneeth's GitHub Statistics](https://github-readme-stats-fast.vercel.app/api?username=Navaneeth-2709&show_icons=true&bg_color=080D18&title_color=00E5A8&icon_color=00BFFF&text_color=EAF2FF&border_color=00E5A8)
+![Navaneeth's GitHub Streak](https://streak-stats.demolab.com?user=Navaneeth-2709&background=080D18&ring=00E5A8&fire=00BFFF&currStreakLabel=EAF2FF&dates=8FA8C8&currStreakNum=EAF2FF&sideNums=EAF2FF&sideLabels=8FA8C8&border=00BFFF)
 
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=Navaneeth-2709&bg_color=0D1117&color=F0F6FC&line=FF9900&point=FF9900&area=true&hide_border=true)
+![Most Used Languages](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Navaneeth-2709&layout=compact&bg_color=080D18&title_color=00BFFF&text_color=EAF2FF&border_color=00BFFF)
 
----
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=Navaneeth-2709&bg_color=080D18&color=EAF2FF&line=00E5A8&point=00BFFF&area=true&area_color=00BFFF&hide_border=true)
+
+</div>
+
+<img src="assets/divider.svg" alt="" width="100%"/>
 
 ## 🤝 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect_with_me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/navaneeth2709/)
-[![GitHub](https://img.shields.io/badge/GitHub-Navaneeth--2709-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Navaneeth-2709)
+<div align="center">
 
----
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-navaneeth2709-080D18?style=for-the-badge&logo=linkedin&logoColor=00BFFF&labelColor=080D18&color=00BFFF)](https://www.linkedin.com/in/navaneeth2709/)
+[![GitHub](https://img.shields.io/badge/GitHub-Navaneeth--2709-080D18?style=for-the-badge&logo=github&logoColor=00E5A8&labelColor=080D18&color=00E5A8)](https://github.com/Navaneeth-2709)
 
-*Learning, Building, and Growing — One Project at a Time. 🚀*
+**Turning curiosity into code, data into insights, and ideas into projects. 🚀**
 
-#LearningInPublic #StudentDeveloper #DataAnalytics #Python #ArtificialIntelligence #AWS #CloudComputing #WebDevelopment
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5A8,100:00BFFF&height=110&section=footer" alt="" width="100%"/>
